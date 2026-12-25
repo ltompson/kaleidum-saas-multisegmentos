@@ -4,16 +4,6 @@
 
 Sequência de capturas da experiência demonstrativa de uma barbearia. Os dados são fictícios e as imagens ilustram o fluxo de reserva e acompanhamento do atendimento, não uma sessão em produção.
 
-## Acesso
-
-**Aplicativo Android — captura de 21/12/2026**
-
-<p align="center"><img src="../media/acesso/login-android.png" width="360" alt="Login do aplicativo Android"></p>
-
-**Interface web — captura histórica de 11/12/2026**
-
-![Login web em versão anterior](../media/acesso/login-web.png)
-
 ## Jornada do cliente
 
 **Etapa 1**

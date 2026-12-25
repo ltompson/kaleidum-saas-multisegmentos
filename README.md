@@ -8,16 +8,6 @@ O Kaleidum é um produto de software comercial em desenvolvimento, pensado para 
 
 > **Repositório exclusivo de portfólio.** Contém capturas selecionadas e documentação de alto nível. O código proprietário, backend, frontend, banco de dados, documentação interna e infraestrutura de produção não são publicados. As capturas utilizam dados demonstrativos. Não se trata de uma aplicação executável ou de um ambiente de produção.
 
-## Acesso ao sistema
-
-**Login — versão Android**
-
-<p align="center"><img src="media/acesso/login-android.png" width="360" alt="Login no aplicativo Android do Kaleidum"></p>
-
-**Login web — captura histórica (11/12/2026)**
-
-![Interface de login web em etapa anterior à identidade visual atual](media/acesso/login-web.png)
-
 ## Demonstração do produto
 
 **Painel de gestão — desktop**
@@ -75,7 +65,7 @@ O fluxo demonstrativo permite acompanhar a jornada do cliente e a evolução do 
 | Mobile | Aplicativo Android e base para iOS |
 | Qualidade | Testes automatizados de backend e frontend |
 
-As capturas da galeria dos dez segmentos foram registradas em ambiente demonstrativo em 23/12/2026. As telas de acesso e do aplicativo incluem registros anteriores, identificados nesta apresentação. As imagens representam etapas do desenvolvimento, sem comprovar disponibilidade comercial ou homologação da produção.
+As capturas da galeria dos dez segmentos foram registradas em ambiente demonstrativo em 23/12/2026. A tela da agenda do aplicativo foi registrada em 21/12/2026. As imagens representam etapas do desenvolvimento, sem comprovar disponibilidade comercial ou homologação da produção.
 
 ## Sobre este repositório
 
