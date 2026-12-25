@@ -1,138 +1,136 @@
-# Kaleidum | Visual demonstration
+# Kaleidum | Galeria visual dos dez segmentos
 
-[English README](../README.md) · [README em português](../README.pt-BR.md)
+[Voltar ao README](../README.md) · [Fluxo demonstrativo](FLUXO-DEMONSTRATIVO.md)
 
-Selected screenshots from ten segments, captured in a demonstration environment on December 23, 2026. No commercial customer data or application source code is included. This gallery is illustrative; the product is under development.
+Capturas de dez segmentos, registradas em 23/12/2026 em ambiente demonstrativo, sem dados de clientes comerciais ou código-fonte. O produto permanece em desenvolvimento.
 
-Capturas de dez segmentos com dados demonstrativos. O produto permanece em desenvolvimento.
+## Barbearia
 
-## Barbershop | Barbearia
+Agenda individual e da equipe.
 
-Appointment planning by professional and team. / Agenda individual e da equipe.
+**Painel administrativo**
 
-**Management interface / Painel administrativo**
+![Painel administrativo demonstrativo](../media/barbearia/management.webp)
 
-![Barbershop management interface](../media/barbearia/management.webp)
+**Agendamento público**
 
-**Public booking / Reserva pública**
+<p align="center"><img src="../media/barbearia/public-booking.webp" width="340" alt="Interface de agendamento público"></p>
 
-<p align="center"><img src="../media/barbearia/public-booking.webp" width="340" alt="Barbershop public booking interface"></p>
 
+## Salão de beleza
 
-## Beauty salon | Salão de beleza
+Catálogo de serviços e agendamentos.
 
-Service catalog and customer appointments. / Catálogo de serviços e agendamentos.
+**Painel administrativo**
 
-**Management interface / Painel administrativo**
+![Painel administrativo demonstrativo](../media/salao-de-beleza/management.webp)
 
-![Beauty salon management interface](../media/salao-de-beleza/management.webp)
+**Agendamento público**
 
-**Public booking / Reserva pública**
+<p align="center"><img src="../media/salao-de-beleza/public-booking.webp" width="340" alt="Interface de agendamento público"></p>
 
-<p align="center"><img src="../media/salao-de-beleza/public-booking.webp" width="340" alt="Beauty salon public booking interface"></p>
 
+## Estética e bem-estar
 
-## Beauty & wellness | Estética e bem-estar
+Agendamentos e fluxos por sessão; a demonstração atual usa um estúdio de Pilates.
 
-Service scheduling and session-based workflows; the current demo uses a Pilates studio. / Agendamentos e fluxos por sessão; a demonstração atual usa um estúdio de Pilates.
+**Painel administrativo**
 
-**Management interface / Painel administrativo**
+![Painel administrativo demonstrativo](../media/estetica/management.webp)
 
-![Beauty & wellness management interface](../media/estetica/management.webp)
+**Agendamento público**
 
-**Public booking / Reserva pública**
+<p align="center"><img src="../media/estetica/public-booking.webp" width="340" alt="Interface de agendamento público"></p>
 
-<p align="center"><img src="../media/estetica/public-booking.webp" width="340" alt="Beauty & wellness public booking interface"></p>
 
+## Pet shop
 
-## Pet care | Pet shop
+Reservas por espécie e porte.
 
-Pet-specific booking by species and size. / Reservas por espécie e porte.
+**Painel administrativo**
 
-**Management interface / Painel administrativo**
+![Painel administrativo demonstrativo](../media/pet-shop/management.webp)
 
-![Pet care management interface](../media/pet-shop/management.webp)
+**Agendamento público**
 
-**Public booking / Reserva pública**
+<p align="center"><img src="../media/pet-shop/public-booking.webp" width="340" alt="Interface de agendamento público"></p>
 
-<p align="center"><img src="../media/pet-shop/public-booking.webp" width="340" alt="Pet care public booking interface"></p>
 
+## Estética automotiva
 
-## Automotive detailing | Estética automotiva
+Reserva de serviços por categoria de veículo.
 
-Vehicle-specific service booking. / Reserva de serviços por categoria de veículo.
+**Painel administrativo**
 
-**Management interface / Painel administrativo**
+![Painel administrativo demonstrativo](../media/estetica-automotiva/management.webp)
 
-![Automotive detailing management interface](../media/estetica-automotiva/management.webp)
+**Agendamento público**
 
-**Public booking / Reserva pública**
+<p align="center"><img src="../media/estetica-automotiva/public-booking.webp" width="340" alt="Interface de agendamento público"></p>
 
-<p align="center"><img src="../media/estetica-automotiva/public-booking.webp" width="340" alt="Automotive detailing public booking interface"></p>
 
+## Aulas
 
-## Classes | Aulas
+Agendamento de aulas e navegação voltada às presenças.
 
-Class scheduling and attendance-oriented navigation. / Agendamento de aulas e navegação voltada às presenças.
+**Painel administrativo**
 
-**Management interface / Painel administrativo**
+![Painel administrativo demonstrativo](../media/aulas/management.webp)
 
-![Classes management interface](../media/aulas/management.webp)
+**Agendamento público**
 
-**Public booking / Reserva pública**
+<p align="center"><img src="../media/aulas/public-booking.webp" width="340" alt="Interface de agendamento público"></p>
 
-<p align="center"><img src="../media/aulas/public-booking.webp" width="340" alt="Classes public booking interface"></p>
 
+## Fotografia
 
-## Photography | Fotografia
+Agendamento de ensaios e navegação voltada às entregas.
 
-Photo-session scheduling and delivery-oriented navigation. / Agendamento de ensaios e navegação voltada às entregas.
+**Painel administrativo**
 
-**Management interface / Painel administrativo**
+![Painel administrativo demonstrativo](../media/fotografia/management.webp)
 
-![Photography management interface](../media/fotografia/management.webp)
+**Agendamento público**
 
-**Public booking / Reserva pública**
+<p align="center"><img src="../media/fotografia/public-booking.webp" width="340" alt="Interface de agendamento público"></p>
 
-<p align="center"><img src="../media/fotografia/public-booking.webp" width="340" alt="Photography public booking interface"></p>
 
+## Quadras esportivas
 
-## Sports courts | Quadras esportivas
+Reservas de quadras por horário.
 
-Court bookings by time slot. / Reservas de quadras por horário.
+**Painel administrativo**
 
-**Management interface / Painel administrativo**
+![Painel administrativo demonstrativo](../media/quadras/management.webp)
 
-![Sports courts management interface](../media/quadras/management.webp)
+**Agendamento público**
 
-**Public booking / Reserva pública**
+<p align="center"><img src="../media/quadras/public-booking.webp" width="340" alt="Interface de agendamento público"></p>
 
-<p align="center"><img src="../media/quadras/public-booking.webp" width="340" alt="Sports courts public booking interface"></p>
 
+## Coworking
 
-## Coworking | Coworking
+Reservas de salas e espaços compartilhados.
 
-Room and shared-space booking. / Reservas de salas e espaços compartilhados.
+**Painel administrativo**
 
-**Management interface / Painel administrativo**
+![Painel administrativo demonstrativo](../media/coworking/management.webp)
 
-![Coworking management interface](../media/coworking/management.webp)
+**Agendamento público**
 
-**Public booking / Reserva pública**
+<p align="center"><img src="../media/coworking/public-booking.webp" width="340" alt="Interface de agendamento público"></p>
 
-<p align="center"><img src="../media/coworking/public-booking.webp" width="340" alt="Coworking public booking interface"></p>
 
+## Serviços residenciais
 
-## Home services | Serviços residenciais
+Solicitação e agendamento de visitas.
 
-Request intake and visit scheduling. / Solicitação e agendamento de visitas.
+**Painel administrativo**
 
-**Management interface / Painel administrativo**
+![Painel administrativo demonstrativo](../media/servicos-residenciais/management.webp)
 
-![Home services management interface](../media/servicos-residenciais/management.webp)
+**Agendamento público**
 
-**Public booking / Reserva pública**
-
-<p align="center"><img src="../media/servicos-residenciais/public-booking.webp" width="340" alt="Home services public booking interface"></p>
+<p align="center"><img src="../media/servicos-residenciais/public-booking.webp" width="340" alt="Interface de agendamento público"></p>
 
 

@@ -1,62 +1,84 @@
-# Kaleidum | Multi-segment SaaS
+# Kaleidum | SaaS multissegmentos
 
-**A multi-tenant management and scheduling platform for service businesses.**
+**Plataforma multi-tenant de gestão e agendamentos para negócios de serviços.**
 
-[Português](README.pt-BR.md) · [Full visual demonstration](docs/DEMONSTRATION.md)
+[Galeria dos dez segmentos](docs/DEMONSTRATION.md) · [Fluxo demonstrativo de agendamento](docs/FLUXO-DEMONSTRATIVO.md)
 
-Kaleidum is a commercial software product under development, designed to help small and medium-sized service businesses organize appointments, teams, customers and daily operations. The product adapts its public booking experience and management workflows to different business segments.
+O Kaleidum é um produto de software comercial em desenvolvimento, pensado para pequenas e médias empresas de serviços organizarem agendamentos, equipe, clientes e operações. A experiência de reserva pública e os fluxos de gestão são adaptados a diferentes segmentos.
 
-> **Portfolio showcase only.** This repository contains selected screenshots and high-level documentation. The proprietary application, backend, frontend, database, internal documentation and production infrastructure are not published here. All screenshots use demonstration data. This is a visual demonstration, not an executable application or a live production environment.
+> **Repositório exclusivo de portfólio.** Contém capturas selecionadas e documentação de alto nível. O código proprietário, backend, frontend, banco de dados, documentação interna e infraestrutura de produção não são publicados. As capturas utilizam dados demonstrativos. Não se trata de uma aplicação executável ou de um ambiente de produção.
 
-## Product preview
+## Acesso ao sistema
 
-**Management panel — desktop**
+**Login — versão Android**
 
-![Desktop management panel for a demonstration barbershop](media/barbearia/management.webp)
+<p align="center"><img src="media/acesso/login-android.png" width="360" alt="Login no aplicativo Android do Kaleidum"></p>
 
-**Public booking — mobile**
+**Login web — captura histórica (11/12/2026)**
 
-<p align="center"><img src="media/barbearia/public-booking.webp" width="340" alt="Mobile public booking for a demonstration barbershop"></p>
+![Interface de login web em etapa anterior à identidade visual atual](media/acesso/login-web.png)
 
-[Explore the screenshots for all ten segments](docs/DEMONSTRATION.md).
+## Demonstração do produto
 
-## Demonstrated use cases
+**Painel de gestão — desktop**
 
-| Business segment | Workflow illustrated |
+![Painel de gestão de uma barbearia demonstrativa](media/barbearia/management.webp)
+
+**Agendamento público — celular**
+
+<p align="center"><img src="media/barbearia/public-booking.webp" width="340" alt="Agendamento público demonstrativo em celular"></p>
+
+**Experiência de agendamento e gestão**
+
+O fluxo demonstrativo permite acompanhar a jornada do cliente e a evolução do atendimento no painel de gestão.
+
+<p align="center"><img src="media/demo/cliente-passo-02.webp" width="340" alt="Etapa do agendamento público"> <img src="media/demo/cliente-passo-05.webp" width="340" alt="Etapa posterior da reserva pública"></p>
+
+![Painel de gestão durante o fluxo demonstrativo](media/demo/painel-realizado.webp)
+
+**Agenda — aplicativo Android**
+
+<p align="center"><img src="media/acesso/agenda-android.png" width="360" alt="Agenda demonstrativa no Android"></p>
+
+[Veja o fluxo demonstrativo completo](docs/FLUXO-DEMONSTRATIVO.md) · [Explore as capturas dos dez segmentos](docs/DEMONSTRATION.md).
+
+## Segmentos demonstrados
+
+| Segmento | Fluxo ilustrado |
 | --- | --- |
-| Barbershop | Appointment planning by professional and team. |
-| Beauty salon | Service catalog and customer appointments. |
-| Beauty & wellness | Service scheduling and session-based workflows; the current demo uses a Pilates studio. |
-| Pet care | Pet-specific booking by species and size. |
-| Automotive detailing | Vehicle-specific service booking. |
-| Classes | Class scheduling and attendance-oriented navigation. |
-| Photography | Photo-session scheduling and delivery-oriented navigation. |
-| Sports courts | Court bookings by time slot. |
-| Coworking | Room and shared-space booking. |
-| Home services | Request intake and visit scheduling. |
+| Barbearia | Agenda individual e da equipe. |
+| Salão de beleza | Catálogo de serviços e agendamentos. |
+| Estética e bem-estar | Agendamentos e fluxos por sessão; a demonstração atual usa um estúdio de Pilates. |
+| Pet shop | Reservas por espécie e porte. |
+| Estética automotiva | Reserva de serviços por categoria de veículo. |
+| Aulas | Agendamento de aulas e navegação voltada às presenças. |
+| Fotografia | Agendamento de ensaios e navegação voltada às entregas. |
+| Quadras esportivas | Reservas de quadras por horário. |
+| Coworking | Reservas de salas e espaços compartilhados. |
+| Serviços residenciais | Solicitação e agendamento de visitas. |
 
-## Engineering focus
+## Diferenciais de engenharia
 
-- Multi-tenant application architecture with server-side authorization and tenant-scoped data.
-- Appointment and resource availability based on service duration and business rules.
-- Responsive public booking, team operations and business-specific navigation.
-- Customer and schedule management, service catalogs, and financial visibility.
-- Automated testing and staged feature validation as part of ongoing development.
+- Arquitetura multi-tenant com autorização no servidor e dados isolados por estabelecimento.
+- Disponibilidade de agendas e recursos baseada em duração de serviços e regras de negócio.
+- Agendamento público responsivo, gestão de equipe e navegação adaptada ao segmento.
+- Gestão de clientes, agendas, catálogo de serviços e acompanhamento financeiro.
+- Testes automatizados e validação progressiva de funcionalidades.
 
-## Technology
+## Tecnologias
 
-| Area | Stack |
+| Área | Stack |
 | --- | --- |
 | Backend | Java, Spring Boot |
 | Frontend | Angular, TypeScript |
-| Persistence | PostgreSQL |
-| Mobile | Android application with iOS groundwork |
-| Quality | Automated backend and frontend tests |
+| Persistência | PostgreSQL |
+| Mobile | Aplicativo Android e base para iOS |
+| Qualidade | Testes automatizados de backend e frontend |
 
-The screenshots were captured from a demonstration environment on December 23, 2026. They illustrate the product at that point in development, not a promise of commercial availability or production readiness.
+As capturas da galeria dos dez segmentos foram registradas em ambiente demonstrativo em 23/12/2026. As telas de acesso e do aplicativo incluem registros anteriores, identificados nesta apresentação. As imagens representam etapas do desenvolvimento, sem comprovar disponibilidade comercial ou homologação da produção.
 
-## About this repository
+## Sobre este repositório
 
-Kaleidum is a proprietary commercial project. This public repository is intentionally limited to portfolio presentation material; it does not distribute or license the application source code.
+O Kaleidum é um projeto comercial proprietário. Este repositório público está limitado ao material de apresentação e não distribui nem licencia o código-fonte da aplicação.
 
-**Lucas Tompson** · Product development and software engineering portfolio
+**Lucas Tompson** · Desenvolvimento de produto e portfólio de engenharia de software
